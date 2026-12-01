@@ -25,7 +25,7 @@ password = admin123
 
 🔗 Live Demo: https://gymflows-delta.vercel.app/
 
-🔗 Fan Made: https://drdoom-xi.vercel.app/
+
 
 ### Personal Portfolio Website
 
@@ -34,6 +34,8 @@ A personal portfolio showcasing my background, technical skills, and projects in
 Tech Stack: HTML, CSS, JavaScript
 
 🔗Live Portfolio:  https://john-dominic-portfolio-porfolio.vercel.app/
+
+🔗 Fan Made: https://drdoom-xi.vercel.app/
 
 
 🔗Graphic Design Portfolio:  https://drive.google.com/drive/folders/1k6gDMoBpCTa0pxMqPFxKDZijFAJY1oqD?usp=drive_link
