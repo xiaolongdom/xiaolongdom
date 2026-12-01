@@ -25,7 +25,7 @@ password = admin123
 
 🔗 Live Demo: https://gymflows-delta.vercel.app/
 
-🔗 Fan Made: https://drdoom-beige.vercel.app/
+🔗 Fan Made: https://drdoom-self.vercel.app/
 
 ### Personal Portfolio Website
 
