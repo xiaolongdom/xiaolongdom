@@ -34,6 +34,9 @@ Tech Stack: HTML, CSS, JavaScript
 🔗Live Portfolio:  https://john-dominic-portfolio-porfolio.vercel.app/
 
 
+🔗Graphic Design Portfolio:  https://drive.google.com/drive/folders/1k6gDMoBpCTa0pxMqPFxKDZijFAJY1oqD?usp=drive_link
+
+
 
 ##  Let's Connect
 
