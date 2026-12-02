@@ -45,7 +45,7 @@ A fan-made web project.
 ### Online shop
 A gym wear web project.
 
-🔗 [View Project](https://stryde-gilt.vercel.app/)
+🔗 [View Project](https://stryde-roan.vercel.app/)
 
 
               
