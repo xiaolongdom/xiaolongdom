@@ -42,6 +42,14 @@ A fan-made web project.
 
 🔗 [View Project](https://drdoom-xi.vercel.app/)
 
+### Online shop
+A gym wear web project.
+
+🔗 [View Project](https://stryde-gilt.vercel.app/)
+
+
+              
+
 ### Graphic Design Portfolio
 A collection of my graphic design work.
 
