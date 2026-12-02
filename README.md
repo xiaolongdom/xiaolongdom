@@ -37,12 +37,12 @@ A personal portfolio showcasing my background, technical skills, and projects in
 
 🔗 [Live Portfolio](https://john-dominic-portfolio-porfolio.vercel.app/)
 
-### Fan Made
+### Doom
 A fan-made web project.
 
 🔗 [View Project](https://drdoom-xi.vercel.app/)
 
-### Online shop
+### Stryde
 A gym wear web project.
 
 🔗 [View Project](https://stryde-roan.vercel.app/)
